@@ -1,0 +1,26 @@
+1. Install SQL server 2022
+	-search for SQL server 2022 developer
+	- click download now
+	- once download finished, start the installation
+	- select custom, select the location, it will start downloading, after  finishing download, click "New SQL server standalone installation...."
+	- specify a free edition, select developer
+	- accept terms
+	- install rules, click next
+	- deselect azure extension for SQL server
+	- Feature selection :
+		- select Database Engine services, Integration services and analysis services
+	- USE default instance as instance Configuration
+        - use windows authentication mode, add current user and click next
+	- click next then analysis services Configuration select server mode as multidimensional mode
+	- then installation will start
+2. Download and install SQL server management studio
+	- search SQL server management studio, download and install
+	- after completion, select connect from object explorer , select the server name and you can click on the down arrow key in server name and select the instance you created earlier by default
+	- then connect, select the database
+	- for any bak file, click the database engine and then click restore database and select the path of the bak file
+	- it will show the database
+
+
+
+
+

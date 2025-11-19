@@ -1,0 +1,16 @@
+Exercises: 
+
+1- Create a one-to-many relationship connecting table "Cookie Types" to "Orders" 
+2- Create a measure to get the total number of orders
+3- Create a measure Total Unit sold
+4- Create a new column to calculate the profit for each row
+5- Create a measure using iterator function to calculate profit for each transaction and then sum the results in cookie type table.
+6- Create a measure cookie type and display the data on a bar chart per cookie
+7- Create a new table that will act as our date table, it should encompass the MIN order date and MAX order date. 
+8- Proceed in adding columns year, month, month number, quarter, day before marking it as date table
+9- Calculate a YTD measure and compare it in a matrix to total profit with respect to month. 
+10- Insert logo
+11- Create a line chart showing Profit over Year and forecast over the next 2 years. 
+12- Add a cookie type list slicer, turn off single select. 
+13- Add a button Year Slicer
+14- Build 5 static roles based on the different customers names. 

@@ -1,0 +1,10 @@
+1. Search for Download UTM for MAC
+2. Use Download (Not from MAC store)
+3. Install CrystalFetch ISO Downloader from apple store
+4. Download windows 11 with CrystalFetch ISO
+5. When the download is finished, we will install UTM 
+6. In UTM, click create a new virtual machine, click virtualize, then select windows, select install windows 10 or higher, then browse and select the file for windows we downloaded, then continue as we go
+7.  when everything finished, run windows and installation of windows will start
+8. Inside the windows, download power bi desktop and install
+ 
+
